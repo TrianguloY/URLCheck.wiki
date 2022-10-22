@@ -4,9 +4,10 @@ You can share them by copying the json, and use them by pasting it in the module
 
 Here is a list of user-generated patterns that you may find interesting:
 
-* [privacy redirector for urlcleaner app](https://gist.github.com/Raj9039852537/d12e73c6314c05bc79e2bdd71a1001bc) by [Raj9039852537](https://github.com/Raj9039852537) [[Discussion](https://github.com/TrianguloY/UrlChecker/discussions/122)]
+* [urlChecker-patternchecker-config](https://github.com/Raj9039852537/urlChecker-patternchecker-config): An external user-generated repository with multiple patterns.
 
 
 ***
 
-Did you created other useful patterns and want to share them here? [Tell us!](https://github.com/TrianguloY/UrlChecker/discussions/categories/show-and-tell)
+Did you created other useful patterns and want to share them here? Just copy/paste it in a public place ([gist](https://gist.github.com/), any [pastebin](https://pastebin.com/)-related site, a blog...) and [tell us!](https://github.com/TrianguloY/UrlChecker/discussions/categories/show-and-tell) \
+Or, upload them to [urlChecker-patternchecker-config](https://github.com/Raj9039852537/urlChecker-patternchecker-config)
