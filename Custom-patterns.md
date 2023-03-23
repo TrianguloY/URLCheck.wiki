@@ -10,7 +10,7 @@ Here is a list of user-generated patterns that you may find interesting:
 
 ***
 
-Replace Fandom links with BreezeWiki. Uses the new field 'excludeRegex':
+Replace Fandom links with BreezeWiki, by [the-blank-x](https://github.com/the-blank-x). Uses the new field 'excludeRegex':
 ```json
 "Fandom ➔ BreezeWiki": {
     "regex": "^https?:\/\/([a-z0-9-]+)\\.fandom\\.com\/(.*)",
