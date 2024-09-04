@@ -59,3 +59,10 @@ Replaces TikTok links with [vxtiktok](https://github.com/dylanpdx/vxtiktok).
 ```
 
 By [RuiNtD](https://github.com/RuiNtD).
+
+
+
+***
+
+Did you created other useful patterns and want to share them here? Just copy/paste it in a public place ([gist](https://gist.github.com/), any [pastebin](https://pastebin.com/)-related site, a blog...) and [tell us!](https://github.com/TrianguloY/UrlChecker/discussions/categories/show-and-tell) \
+Or, upload them to [urlChecker-patternchecker-config](https://github.com/Raj9039852537/urlChecker-patternchecker-config)
