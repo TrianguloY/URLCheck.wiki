@@ -10,7 +10,13 @@ Here is a list of user-generated patterns that you may find interesting:
 
 ***
 
-Replace Fandom links with BreezeWiki, by [the-blank-x](https://github.com/the-blank-x). Uses the new field 'excludeRegex':
+
+
+### Fandom ➔ BreezWiki
+
+Replace Fandom links with BreezeWiki.
+
+Uses the new field 'excludeRegex':
 ```json
 "Fandom ➔ BreezeWiki": {
     "regex": "^https?:\/\/([a-z0-9-]+)\\.fandom\\.com\/(.*)",
@@ -19,6 +25,41 @@ Replace Fandom links with BreezeWiki, by [the-blank-x](https://github.com/the-bl
     "enabled": "false"
   }
 ```
+
+By [the-blank-x](https://github.com/the-blank-x)
+
+
+
+### Twitter ➔ FxTwitter
+
+Replaces Twitter / X links with [FxTwitter](https://github.com/FixTweet/FxTwitter).
+
+Can also be changed to fixupx.com (shorter) or vxtwitter.com
+
+```json
+"Twitter ➔ FxTwitter": {
+  "regex": "^https?://(?:[a-z0-9-]+\\.)*?(?:twitter|x).com/(.*)",
+  "replacement": "https://fxtwitter.com/$1"
+}
+```
+
+By [RuiNtD](https://github.com/RuiNtD).
+
+
+
+### TikTok ➔ Vxtiktok
+
+Replaces TikTok links with [vxtiktok](https://github.com/dylanpdx/vxtiktok).
+
+```json
+"TikTok ➔ VxTikTok": {
+  "regex": "^https?://(?:[a-z0-9-]+\\.)*?tiktok.com/(.*)",
+  "replacement": "https://vxtiktok.com/$1"
+}
+```
+
+By [RuiNtD](https://github.com/RuiNtD).
+
 
 
 ***
