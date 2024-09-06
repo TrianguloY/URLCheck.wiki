@@ -11,12 +11,13 @@ Here is a list of user-generated patterns that you may find interesting:
 ***
 
 
-
-### Fandom ➔ BreezWiki
+<details>
+<summary>Fandom ➔ BreezWiki</summary>
 
 Replace Fandom links with BreezeWiki.
 
 Uses the new field 'excludeRegex':
+
 ```json
 "Fandom ➔ BreezeWiki": {
     "regex": "^https?:\/\/([a-z0-9-]+)\\.fandom\\.com\/(.*)",
@@ -28,9 +29,12 @@ Uses the new field 'excludeRegex':
 
 By [the-blank-x](https://github.com/the-blank-x)
 
+</details>
 
 
-### Twitter ➔ FxTwitter
+
+<details>
+<summary>Twitter ➔ FxTwitter</summary>
 
 Replaces Twitter / X links with [FxTwitter](https://github.com/FixTweet/FxTwitter).
 
@@ -45,9 +49,12 @@ Can also be changed to fixupx.com (shorter) or vxtwitter.com
 
 By [RuiNtD](https://github.com/RuiNtD).
 
+</details>
 
 
-### TikTok ➔ Vxtiktok
+
+<details>
+<summary>TikTok ➔ Vxtiktok</summary>
 
 Replaces TikTok links with [vxtiktok](https://github.com/dylanpdx/vxtiktok).
 
@@ -60,7 +67,37 @@ Replaces TikTok links with [vxtiktok](https://github.com/dylanpdx/vxtiktok).
 
 By [RuiNtD](https://github.com/RuiNtD).
 
+</details>
 
+
+
+<details>
+<summary>Search on Google</summary>
+
+```json
+"Search on google": {
+    "encode": true,
+    "regex": ".*",
+    "replacement": "https:\/\/www.google.com\/search?q=$0"
+  }
+
+```
+</details>
+
+
+
+<details>
+<summary>Search on DuckDuckGo</summary>
+
+```json
+"Search on google": {
+    "encode": true,
+    "regex": ".*",
+    "replacement": "https:\/\/duckduckgo.com?q=$0"
+  }
+
+```
+</details>
 
 ***
 
