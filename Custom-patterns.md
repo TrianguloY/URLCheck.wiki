@@ -99,6 +99,39 @@ By [RuiNtD](https://github.com/RuiNtD).
 ```
 </details>
 
+
+<details>
+<summary>Try to download using cobalt.tools</summary>
+
+Download video or audio using [cobalt.tools](https://cobalt.tools/).
+
+```json
+"Try to download using cobalt.tools": {
+    "regex": "^https?:\/\/(?!cobalt\\.tools)",
+    "replacement": "https:\/\/cobalt.tools\/#$0"
+}
+```
+
+Based on [suggestion](https://github.com/TrianguloY/UrlChecker/discussions/386) by [squeak9](https://github.com/squeak9)
+
+</details>
+
+<details>
+<summary>Check with urlscan.io</summary>
+
+Scan the url with [urlscan.io](https://urlscan.io/).
+
+```json
+"Check with urlscan.io": {
+    "regex": "^https?:\/\/(?!urlscan\\.io)",
+    "replacement": "https:\/\/urlscan.io\/#$0"
+}
+```
+
+Based on [suggestion](https://github.com/TrianguloY/UrlChecker/issues/260#issuecomment-1880039527) by [Antsy4904](https://github.com/Antsy4904), (and rediscovered by [squeak9](https://github.com/squeak9))
+
+</details>
+
 ***
 
 Did you created other useful patterns and want to share them here? Just copy/paste it in a public place ([gist](https://gist.github.com/), any [pastebin](https://pastebin.com/)-related site, a blog...) and [tell us!](https://github.com/TrianguloY/UrlChecker/discussions/categories/show-and-tell) \
