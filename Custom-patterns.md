@@ -77,11 +77,14 @@ By [RuiNtD](https://github.com/RuiNtD).
 ```json
 "Search on google": {
     "encode": true,
-    "regex": ".*",
-    "replacement": "https:\/\/www.google.com\/search?q=$0"
+    "regex": "^(.*)$",
+    "replacement": "https:\/\/www.google.com\/search?q=$1"
   }
 
 ```
+
+[Requested](https://github.com/TrianguloY/URLCheck/issues/377#issuecomment-2330159999) by [KorigamiK](https://github.com/KorigamiK), with fixes from [Bakr-Ali](https://github.com/Bakr-Ali)
+
 </details>
 
 
@@ -90,13 +93,16 @@ By [RuiNtD](https://github.com/RuiNtD).
 <summary>Search on DuckDuckGo</summary>
 
 ```json
-"Search on google": {
+"Search on DuckDuckGo": {
     "encode": true,
-    "regex": ".*",
-    "replacement": "https:\/\/duckduckgo.com?q=$0"
+    "regex": "^(.*)$",
+    "replacement": "https:\/\/duckduckgo.com?q=$1"
   }
 
 ```
+
+[Requested](https://github.com/TrianguloY/URLCheck/issues/377#issuecomment-2330159999) by [KorigamiK](https://github.com/KorigamiK), with fixes from [Bakr-Ali](https://github.com/Bakr-Ali)
+
 </details>
 
 
