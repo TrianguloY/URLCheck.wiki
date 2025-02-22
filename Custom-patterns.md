@@ -138,6 +138,28 @@ Based on [suggestion](https://github.com/TrianguloY/UrlChecker/issues/260#issuec
 
 </details>
 
+<details>
+<summary>Music Streaming Service to Songlink page</summary>
+
+For https://odesli.co/
+
+Spotify only (for now)
+
+```json
+"Spotify Track ➔ Song.link": {
+  "regex": "^https?://(?:[a-z0-9-]+\\.)*?spotify.com/track/([a-zA-Z0-9]+)",
+  "replacement": "https://song.link/s/$1"
+},
+"Spotify Album ➔ Album.link": {
+  "regex": "^https?://(?:[a-z0-9-]+\\.)*?spotify.com/album/([a-zA-Z0-9]+)",
+  "replacement": "https://album.link/s/$1"
+}
+```
+
+By [shalva-an](https://github.com/shalva-an) (on https://github.com/TrianguloY/URLCheck/issues/422)
+
+</details>
+
 ***
 
 Did you created other useful patterns and want to share them here? Just copy/paste it in a public place ([gist](https://gist.github.com/), any [pastebin](https://pastebin.com/)-related site, a blog...) and [tell us!](https://github.com/TrianguloY/UrlChecker/discussions/categories/show-and-tell) \
