@@ -34,7 +34,7 @@ By [the-blank-x](https://github.com/the-blank-x)
 
 
 <details>
-<summary>Twitter ➔ FxTwitter</summary>
+<summary>Twitter ➔ FxTwitter (and more)</summary>
 
 Replaces Twitter / X links with [FxTwitter](https://github.com/FixTweet/FxTwitter).
 
@@ -42,10 +42,12 @@ Can also be changed to fixupx.com (shorter) or vxtwitter.com
 
 ```json
 "Twitter ➔ FxTwitter": {
-  "regex": "^https?://(?:[a-z0-9-]+\\.)*?(?:twitter|x).com/(.*)",
+  "regex": "^https?://(?:[a-z0-9-]+\\.)?(?:twitter|x)\\.com/(\\w+/status/\\d+)",
   "replacement": "https://fxtwitter.com/$1"
 }
 ```
+
+More Twitter-related patterns here: https://gist.github.com/RuiNtD/fd56ead200a315262e27e8fbae062ae6
 
 By [RuiNtD](https://github.com/RuiNtD).
 
