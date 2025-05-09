@@ -69,6 +69,28 @@ Replaces TikTok links with [vxtiktok](https://github.com/dylanpdx/vxtiktok).
 
 By [RuiNtD](https://github.com/RuiNtD).
 
+Note: other urls like 'kktiktok .com' may work too.
+
+</details>
+
+
+
+<details>
+<summary>Instagram ➔ InstaFix</summary>
+
+Replaces Instagram links with [InstaFix](https://github.com/Wikidepia/InstaFix).
+
+```json
+"Instagram ➔ InstaFix": {
+  "regex": "^https?:\/\/(?:[a-z0-9-]+\\.)*?instagram.com\/(.*)",
+  "replacement": "https:\/\/ddinstagram.com\/$1"
+}
+```
+
+By [RuiNtD](https://github.com/RuiNtD).
+
+Note: other urls like 'kkinstagram.com' may work too.
+
 </details>
 
 
