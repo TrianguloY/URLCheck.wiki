@@ -1,6 +1,7 @@
 The Patterns checker module allows you to create custom patterns and redirections that can even be applied automatically.
 
 You can share them by copying the json, and use them by pasting it in the module settings inside the app.
+The full documentation for pattern creation can be found inside the app, in the JSON editor (at the top).
 
 Here is a list of user-generated patterns that you may find interesting:
 
