@@ -2,6 +2,7 @@
 
 [Custom Patterns](https://github.com/TrianguloY/UrlChecker/wiki/Custom-patterns): User-generated patterns/redirections for the Patterns checker module
 
+[Automations](https://github.com/TrianguloY/URLCheck/wiki/Automations): User-generated automations
 
 ***
 
